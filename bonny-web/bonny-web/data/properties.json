@@ -1,0 +1,28 @@
+{
+  "listado": [
+    {
+      "id": "san-martin-364",
+      "titulo": "Casa con lote en San Martín 364",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "precio": "USD 85.000",
+      "ubicacion": "San Martín 364, Lobos",
+      "superficie": "371 m²",
+      "ambientes": "3 amb.",
+      "imagen": "",
+      "destacada": true
+    },
+    {
+      "id": "lote-rm2-esquina",
+      "titulo": "4 lotes en bloque, esquina, RM2",
+      "operacion": "Venta",
+      "tipo": "Lote",
+      "precio": "Consultar",
+      "ubicacion": "Esquina, Lobos",
+      "superficie": "730 m²",
+      "ambientes": "RM2",
+      "imagen": "",
+      "destacada": true
+    }
+  ]
+}
