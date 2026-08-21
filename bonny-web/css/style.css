@@ -6,21 +6,45 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap');
 
+@font-face {
+  font-family: 'Optician Sans';
+  src: url('../fonts/optician-sans.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Trade Gothic';
+  src: url('../fonts/Trade_Gothic_LT.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Trade Gothic';
+  src: url('../fonts/Trade_Gothic_LT_Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --teal-deep: #0B6B7C;
-  --teal: #0B8A9F;
-  --teal-bright: #02A2BC;
+  --teal-deep: #237E92;
+  --teal: #2DA0B9;
+  --teal-bright: #2DA0B9;
   --teal-mist: #E4F3F5;
-  --ink: #1D2321;
-  --ink-soft: #3E4645;
+  --ink: #5B5A5A;
+  --ink-soft: #7C7B7B;
   --paper: #FAFAF8;
   --paper-warm: #F3F1EC;
   --line: #D8D4CA;
   --gray: #B7B7B7;
   --stamp: #C9603C; /* acento cálido puntual, tipo sello de tasación */
 
-  --font-display: 'Montserrat', sans-serif;
-  --font-body: 'Inter', sans-serif;
+  --font-display: 'Optician Sans', 'Montserrat', sans-serif;
+  --font-body: 'Trade Gothic', 'Inter', sans-serif;
   --font-mono: 'IBM Plex Mono', monospace;
 }
 
@@ -67,8 +91,13 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.01em;
   color: var(--teal-deep);
   display: flex;
-  align-items: baseline;
-  gap: 8px;
+  align-items: center;
+  gap: 10px;
+}
+.brand-icon {
+  height: 30px;
+  width: auto;
+  display: block;
 }
 .brand span {
   font-family: var(--font-mono);
@@ -343,6 +372,34 @@ section { padding: 84px 0; }
 .about-card dd { margin: 2px 0 0; }
 .about-text p { color: var(--ink-soft); font-size: 1rem; }
 
+.mvv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  margin: 28px 0;
+}
+.mvv-item {
+  background: var(--paper-warm);
+  padding: 20px 18px;
+}
+.mvv-item .idx {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal-deep);
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.mvv-item p { font-size: 0.86rem; margin: 0; color: var(--ink-soft); }
+
+@media (max-width: 640px) {
+  .mvv-grid { grid-template-columns: 1fr; }
+}
+
 /* ---------- Contacto ---------- */
 .contact-grid {
   display: grid;
@@ -382,10 +439,22 @@ footer {
   padding: 36px 0;
   font-size: 0.82rem;
   color: var(--ink-soft);
+}
+.footer-inner {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 16px;
+}
+.footer-logo {
+  height: 44px;
+  width: auto;
+}
+.footer-text {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 
 /* ---------- Responsive ---------- */
