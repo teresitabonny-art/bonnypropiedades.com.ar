@@ -357,13 +357,26 @@ section { padding: 84px 0; }
   gap: 56px;
   align-items: start;
 }
+.about-media {
+  position: relative;
+}
+.about-photo {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
 .about-card {
   background: var(--teal-deep);
   color: #fff;
-  padding: 30px;
+  padding: 26px 28px;
   border-radius: 4px;
   font-family: var(--font-mono);
   font-size: 0.82rem;
+  margin: -60px 20px 0;
+  position: relative;
+  box-shadow: 0 20px 40px -20px rgba(0,0,0,0.35);
 }
 .about-card .name { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; margin-bottom: 4px; }
 .about-card .role { opacity: 0.85; margin-bottom: 22px; }
@@ -473,4 +486,32 @@ footer {
 a:focus-visible, button:focus-visible {
   outline: 2px solid var(--teal-bright);
   outline-offset: 2px;
+}
+
+/* WhatsApp flotante */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 58px;
+  height: 58px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px -8px rgba(0,0,0,0.4);
+  z-index: 100;
+  transition: transform .2s;
+}
+.whatsapp-float:hover {
+  transform: scale(1.08);
+}
+@media (max-width: 640px) {
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    bottom: 16px;
+    right: 16px;
+  }
 }
