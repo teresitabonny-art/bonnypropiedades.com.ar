@@ -519,3 +519,30 @@ a:focus-visible, button:focus-visible {
     right: 16px;
   }
 }
+
+/* ---------- Detalle de propiedad (ventana con fotos) ---------- */
+.prop-card { cursor: pointer; }
+.prop-card:focus-visible { outline: 2px solid #2DA0B9; outline-offset: 2px; }
+.prop-count { position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.65); color: #fff; font-size: .75rem; padding: 3px 9px; border-radius: 3px; }
+.prop-media { position: relative; }
+.prop-modal { position: fixed; inset: 0; background: rgba(0,0,0,.75); display: none; z-index: 1000; overflow-y: auto; padding: 24px 16px; }
+.prop-modal.open { display: block; }
+.prop-modal-box { background: #fff; max-width: 1000px; margin: 0 auto; position: relative; }
+.prop-modal-close { position: absolute; top: 8px; right: 10px; z-index: 5; width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); font-size: 1.6rem; line-height: 1; cursor: pointer; }
+.gal-main { position: relative; background: #111; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; }
+.gal-main img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.gal-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 56px; border: 0; background: rgba(255,255,255,.85); font-size: 2rem; cursor: pointer; }
+.gal-nav.prev { left: 8px; } .gal-nav.next { right: 8px; }
+.gal-counter { position: absolute; left: 10px; bottom: 10px; background: rgba(0,0,0,.65); color: #fff; font-size: .8rem; padding: 3px 9px; border-radius: 3px; }
+.gal-thumbs { display: flex; gap: 6px; overflow-x: auto; padding: 8px; background: #f2f2f2; }
+.gal-thumbs img { height: 62px; width: 92px; object-fit: cover; cursor: pointer; opacity: .6; flex: none; }
+.gal-thumbs img.on { opacity: 1; outline: 2px solid #2DA0B9; }
+.prop-modal-info { padding: 22px 24px 28px; }
+.prop-modal-info h2 { margin: 6px 0 4px; }
+.prop-tag.static { position: static; display: inline-block; }
+.prop-desc { margin: 16px 0; line-height: 1.6; }
+.prop-feats { margin: 0 0 20px; padding-left: 18px; columns: 2; }
+.btn-wa, .btn-call { display: inline-block; padding: 12px 20px; font-weight: 700; text-decoration: none; margin: 0 8px 8px 0; }
+.btn-wa { background: #2DA0B9; color: #fff; }
+.btn-call { border: 1px solid #2DA0B9; color: #2DA0B9; }
+@media (max-width: 600px) { .prop-feats { columns: 1; } .prop-modal { padding: 0; } .gal-main { aspect-ratio: 4 / 3; } }
