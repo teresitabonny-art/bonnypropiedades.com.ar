@@ -73,17 +73,17 @@ img { max-width: 100%; display: block; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(250, 250, 248, 0.92);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--line);
+  background: #fff;
+  border-bottom: 1px solid #B7B7B7;
 }
 .site-header .wrap {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 16px;
-  padding-bottom: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
 }
+.brand-logo { height: 62px; width: auto; display: block; }
 .brand {
   font-family: var(--font-display);
   font-weight: 800;
@@ -546,3 +546,19 @@ a:focus-visible, button:focus-visible {
 .btn-wa { background: #2DA0B9; color: #fff; }
 .btn-call { border: 1px solid #2DA0B9; color: #2DA0B9; }
 @media (max-width: 600px) { .prop-feats { columns: 1; } .prop-modal { padding: 0; } .gal-main { aspect-ratio: 4 / 3; } }
+
+/* Encabezado de la página Propiedades: alineado a la izquierda y más grande */
+.wrap.section-head { max-width: 1160px; }
+.wrap.section-head h2 { font-size: clamp(2.3rem, 4.5vw, 3.2rem); }
+.wrap.section-head p { font-size: 1.05rem; }
+
+/* Botones flotantes de Instagram y Facebook (sobre el de WhatsApp) */
+.social-float { position: fixed; right: 24px; width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px -8px rgba(0,0,0,.4); z-index: 100; transition: transform .2s; }
+.social-float:hover { transform: scale(1.08); }
+.social-float.fb { background: #1877F2; bottom: 94px; }
+.social-float.ig { background: linear-gradient(45deg, #F9A03F, #E1306C 55%, #833AB4); bottom: 164px; }
+@media (max-width: 640px) {
+  .social-float { width: 52px; height: 52px; right: 16px; }
+  .social-float.fb { bottom: 80px; }
+  .social-float.ig { bottom: 140px; }
+}
