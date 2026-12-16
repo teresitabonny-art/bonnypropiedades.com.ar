@@ -1,1 +1,23 @@
-
+name: Guardar fotos en la web
+on: [workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Bajar y guardar las fotos
+        run: python scripts/guardar_fotos.py bonny-web
+        continue-on-error: true
+      - name: Subir los cambios
+        run: |
+          git config user.name "Bonny web"
+          git config user.email "web@bonnypropiedades.com.ar"
+          git add bonny-web
+          git diff --cached --quiet || git commit -m "Guardar fotos de las propiedades en la web"
+          git push
